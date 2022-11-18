@@ -1,3 +1,3 @@
-Welcome to the ~[DeepClean]~ wiki!
+Welcome to the [DeepClean] wiki!
 
 
